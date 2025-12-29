@@ -1,0 +1,3 @@
+Name: Sirish Shrestha
+hobby: photography
+Hello this is a test for git in workshop
